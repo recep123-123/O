@@ -1,0 +1,11 @@
+{
+  "name": "omninomics-6-7-incremental-performans-kalibrasyon",
+  "version": "6.7.0",
+  "private": true,
+  "scripts": {
+    "build": "echo Static Vercel deployment ready",
+    "start": "echo Deploy to Vercel or open public/index.html"
+  },
+  "dependencies": {},
+  "description": "OMNINOMICS v6.7 incremental performans, block bootstrap, OOS holdout, CVD divergence ve kalibrasyon motoru"
+}
